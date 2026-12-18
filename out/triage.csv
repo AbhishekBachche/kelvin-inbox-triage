@@ -1,0 +1,41 @@
+id,thread,category,route,team,priority,ticket_id,ticket_lookup,ticket_status,pii_redacted,language,draft,reasons
+m01,SR-40112,service_delay,escalate,dispatch,P1,SR-40112,found,scheduled,False,en,,Slot ended or repeated chasers for today's slot; 3 messages on this ticket; Earlier message; use the latest thread decision
+m02,m02,refund,route_to_team,returns,P2,,no_id,,False,en,,Refund requires returns team
+m03,SR-39877,legal,escalate,supervisor,P1,SR-39877,found,closed,True,en,,Legal threat or repeated failure
+m04,SR-40130,service_status,route_to_team,dispatch,P2,SR-40130,found,unassigned,False,hinglish,,Ticket needs assignment
+m05,SR-40087,service_status,draft_for_approval,,P2,SR-40087,found,scheduled,False,en,"Your service visit for SR-40087 is scheduled for Sat 12 Dec, 2-5 pm.
+
+Kelvin Home Appliances Support",Ticket snapshot supports a status draft
+m06,m06,non_customer,no_reply,accounts,P3,,no_id,,False,en,,Supplier invoice; forward to accounts
+m07,SR-40112,service_delay,escalate,dispatch,P1,SR-40112,found,scheduled,False,en,,Slot ended or repeated chasers for today's slot; 3 messages on this ticket; Earlier message; use the latest thread decision
+m08,SR-40141,warranty,route_to_team,warranty,P2,SR-40141,found,awaiting_documents,True,en,,Documents require warranty review
+m09,SR-40155,service_status,draft_for_approval,,P2,SR-40155,found,scheduled,False,en,"Your service visit for SR-40155 is scheduled for Tue 15 Dec, 10 am-1 pm.
+
+Kelvin Home Appliances Support",Ticket snapshot supports a status draft
+m10,SR-40102,service_status,draft_for_approval,,P2,SR-40102,found,awaiting_part,False,en,"Your service request SR-40102 is awaiting a part. A visit date is not yet confirmed.
+
+Kelvin Home Appliances Support",Ticket snapshot supports a status draft
+m11,m11,safety,escalate,supervisor,P1,,no_id,,False,en,,Potential safety issue
+m12,SR-40099,service_status,draft_for_approval,,P2,SR-40099,found,scheduled,False,en,,Ticket snapshot supports a status draft; 2 messages on this ticket; Earlier message; use the latest thread decision
+m13,SR-40126,service_action,route_to_team,dispatch,P2,SR-40126,found,scheduled,False,en,,Ticket action requires dispatch
+m14,m14,malformed_id,draft_for_approval,,P2,,malformed,,False,en,"Please share your correct service request number so we can check its status.
+
+Kelvin Home Appliances Support",Ask for the correct service ID
+m15,SR-40112,service_delay,escalate,dispatch,P1,SR-40112,found,scheduled,False,en,,Slot ended or repeated chasers for today's slot; 3 messages on this ticket
+m16,m16,non_customer,no_reply,,P3,,no_id,,False,en,,Sales pitch; archive without reply
+m17,SR-40144,service_status,draft_for_approval,,P2,SR-40144,found,scheduled,False,en,"Your service visit for SR-40144 is scheduled for Sat 12 Dec, 2-5 pm.
+
+Kelvin Home Appliances Support",Ticket snapshot supports a status draft
+m18,m18,refund,route_to_team,returns,P2,,no_id,,False,en,,Refund requires returns team
+m19,SR-40118,service_status,draft_for_approval,,P2,SR-40118,found,scheduled,False,en,"Your service visit for SR-40118 is scheduled for Sun 13 Dec, 10 am-1 pm.
+
+Kelvin Home Appliances Support",Ticket snapshot supports a status draft
+m20,SR-40093,misconduct,escalate,supervisor,P1,SR-40093,found,closed,False,en,,Staff misconduct reported
+m21,SR-40160,service_status,route_to_team,dispatch,P2,,not_found,,False,en,,Service ID absent from export
+m22,SR-40099,service_status,draft_for_approval,,P2,SR-40099,found,scheduled,False,en,"Your service visit for SR-40099 is scheduled for Sat 12 Dec, 10 am-1 pm.
+
+Kelvin Home Appliances Support",Ticket snapshot supports a status draft; 2 messages on this ticket
+m23,m23,unknown,route_to_team,triage,P2,,no_id,,False,en,,No supported rule matched
+m24,SR-40133,service_status,draft_for_approval,,P2,SR-40133,found,scheduled,False,hinglish,"Aapki service request SR-40133 ka visit Mon 14 Dec, 2-5 pm ke liye scheduled hai.
+
+Kelvin Home Appliances Support",Ticket snapshot supports a status draft
